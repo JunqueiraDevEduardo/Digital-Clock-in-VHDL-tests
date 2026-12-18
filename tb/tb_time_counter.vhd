@@ -27,8 +27,17 @@ architecture sim of tb_time_counter is
     signal sim_done   : boolean := false;
 begin
 
-    -- 100 MHz clock generator
-    clk <= not clk after CLK_PERIOD / 2 when not sim_done else '0';
+    -- Classic 100 MHz clock generator process
+    clk_process : process
+    begin
+        while not sim_done loop
+            clk <= '0';
+            wait for CLK_PERIOD / 2;
+            clk <= '1';
+            wait for CLK_PERIOD / 2;
+        end loop;
+        wait;
+    end process clk_process;
 
     dut : entity work.time_counter
         port map (

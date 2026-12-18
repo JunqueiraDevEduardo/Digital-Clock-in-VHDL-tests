@@ -27,18 +27,18 @@ begin
             if rst = '1' then
                 seg_reg <= "1111111"; -- All segments off during reset
             else
-                case to_integer(bcd) is
-                    --           gfedcba (active-low: '0' = lit)
-                    when 0      => seg_reg <= "1000000";
-                    when 1      => seg_reg <= "1111001";
-                    when 2      => seg_reg <= "0100100";
-                    when 3      => seg_reg <= "0110000";
-                    when 4      => seg_reg <= "0011001";
-                    when 5      => seg_reg <= "0010010";
-                    when 6      => seg_reg <= "0000010";
-                    when 7      => seg_reg <= "1111000";
-                    when 8      => seg_reg <= "0000000";
-                    when 9      => seg_reg <= "0010000";
+                case bcd is
+                    --               gfedcba (active-low: '0' = lit)
+                    when "0000" => seg_reg <= "1000000"; -- 0
+                    when "0001" => seg_reg <= "1111001"; -- 1
+                    when "0010" => seg_reg <= "0100100"; -- 2
+                    when "0011" => seg_reg <= "0110000"; -- 3
+                    when "0100" => seg_reg <= "0011001"; -- 4
+                    when "0101" => seg_reg <= "0010010"; -- 5
+                    when "0110" => seg_reg <= "0000010"; -- 6
+                    when "0111" => seg_reg <= "1111000"; -- 7
+                    when "1000" => seg_reg <= "0000000"; -- 8
+                    when "1001" => seg_reg <= "0010000"; -- 9
                     when others => seg_reg <= "1111111"; -- Blank for invalid BCD
                 end case;
             end if;

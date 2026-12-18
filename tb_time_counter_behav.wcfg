@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_time_counter_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_time_counter" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0 ns"></ZoomStartTime>
+      <ZoomEndTime time="7 ns"></ZoomEndTime>
+      <Cursor1Time time="50,000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="11" />
+   <wvobject fp_name="/tb_time_counter/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/en_1hz" type="logic">
+      <obj_property name="ElementShortName">en_1hz</obj_property>
+      <obj_property name="ObjectShortName">en_1hz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/hour_tens" type="array">
+      <obj_property name="ElementShortName">hour_tens[3:0]</obj_property>
+      <obj_property name="ObjectShortName">hour_tens[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/hour_units" type="array">
+      <obj_property name="ElementShortName">hour_units[3:0]</obj_property>
+      <obj_property name="ObjectShortName">hour_units[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/min_tens" type="array">
+      <obj_property name="ElementShortName">min_tens[3:0]</obj_property>
+      <obj_property name="ObjectShortName">min_tens[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/min_units" type="array">
+      <obj_property name="ElementShortName">min_units[3:0]</obj_property>
+      <obj_property name="ObjectShortName">min_units[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/sec_tens" type="array">
+      <obj_property name="ElementShortName">sec_tens[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sec_tens[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/sec_units" type="array">
+      <obj_property name="ElementShortName">sec_units[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sec_units[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/sim_done" type="other">
+      <obj_property name="ElementShortName">sim_done</obj_property>
+      <obj_property name="ObjectShortName">sim_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_time_counter/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+</wave_config>
